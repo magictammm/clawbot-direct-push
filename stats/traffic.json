@@ -1,6 +1,6 @@
 {
   "repo": "magictammm/clawbot-direct-push",
-  "updated_at": "2026-12-25T07:20:58Z",
+  "updated_at": "2026-12-26T06:57:00Z",
   "note": "GitHub 官方 Traffic 数据归档。API 仅返回最近 14 天，本文件逐日累计。",
   "days": {
     "2026-09-26": {
@@ -530,6 +530,24 @@
       "view_uniques": 0,
       "clones": 17,
       "clone_uniques": 10
+    },
+    "2026-12-23": {
+      "views": 1,
+      "view_uniques": 1,
+      "clones": 20,
+      "clone_uniques": 13
+    },
+    "2026-12-24": {
+      "views": 3,
+      "view_uniques": 3,
+      "clones": 6,
+      "clone_uniques": 6
+    },
+    "2026-12-25": {
+      "views": 2,
+      "view_uniques": 2,
+      "clones": 19,
+      "clone_uniques": 13
     }
   }
 }
